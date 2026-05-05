@@ -1,0 +1,31 @@
+{
+  "web_development": {
+    "beginner": [
+      {
+        "phase": "Phase 1",
+        "title": "Basics",
+        "skills": ["HTML", "CSS", "Flexbox"],
+        "projects": ["Portfolio Website"],
+        "tools": ["VS Code"]
+      },
+      {
+        "phase": "Phase 2",
+        "title": "JavaScript",
+        "skills": ["JS Basics", "DOM"],
+        "projects": ["Todo App"],
+        "tools": ["Chrome DevTools"]
+      }
+    ]
+  },
+  "data_science": {
+    "beginner": [
+      {
+        "phase": "Phase 1",
+        "title": "Python Basics",
+        "skills": ["Python", "Numpy"],
+        "projects": ["Data Analysis"],
+        "tools": ["Jupyter"]
+      }
+    ]
+  }
+}
